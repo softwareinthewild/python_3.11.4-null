@@ -1,0 +1,5 @@
+#!/opt/tools/python_core/python_3.11.4-null/bin/python3.11
+
+import pydoc
+if __name__ == '__main__':
+    pydoc.cli()

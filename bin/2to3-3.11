@@ -1,0 +1,5 @@
+#!/opt/tools/python_core/python_3.11.4-null/bin/python3.11
+import sys
+from lib2to3.main import main
+
+sys.exit(main("lib2to3.fixes"))
